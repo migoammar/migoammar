@@ -20,7 +20,7 @@ Self-directed cybersecurity learner focused on **SOC / Threat Hunting**, working
 
 ### 🔍 Active Project — SOC Investigation Lab Series
 
-10-case series investigating real attack techniques (EVTX-ATTACK-SAMPLES / custom Sysmon telemetry) in Splunk, each mapped to **MITRE ATT&CK** with a full recruiter-grade write-up: *Hypothesis → Investigation Timeline → Attack Timeline → MITRE Mapping → Findings → Evidence → Detection Logic (Sigma) → Recommendations*.
+10-case  investigating real attack techniques (EVTX-ATTACK-SAMPLES / custom Sysmon telemetry) in Splunk, each mapped to **MITRE ATT&CK** with a full recruiter-grade write-up: *Hypothesis → Investigation Timeline → Attack Timeline → MITRE Mapping → Findings → Evidence → Detection Logic (Sigma) → Recommendations*.
 
 <div align="center">
 
