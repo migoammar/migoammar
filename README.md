@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=250&section=header&text=Mirgani%20Ammar&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=SOC%20Tier%201%20Analyst%20(Aspiring)%20%7C%20Threat%20Hunter%20in%20Training&descSize=16&descAlignY=55" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=250&section=header&text=Mirgani%20Ammar&fontSize=42&fontColor=ffffff&fontAlignY=35&desc=SOC%20Tier%201%20Analyst%20%20%7C%20Threat%20Hunter%20in%20Training&descSize=16&descAlignY=55" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Splunk+%7C+Sigma+%7C+MITRE+ATT%26CK;Investigating+real+attack+telemetry...;Turning+logs+into+findings.&font=Fira+Code&center=true&width=500&height=40&color=58A6FF&vCenter=true&size=20"/>
 
