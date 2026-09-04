@@ -34,7 +34,7 @@ Self-directed cybersecurity learner focused on **SOC / Threat Hunting**, working
 | 06 | Credential Access – LSASS | — | ✅ |
 | 07 | Process Injection – Hollowing | `T1055.012` | ✅ |
 | 08 | WMI Abuse & Remote Execution | `T1047` | ✅ |
-| 09 | Multi-Stage Attack Chain | — | 🔜 |
+| 09 | Multi-Stage Attack Chain | — | ✅ |
 | 10 | DCSync → Golden Ticket → Lateral Movement (AD) | — | 🔜 |
 
 </div>
